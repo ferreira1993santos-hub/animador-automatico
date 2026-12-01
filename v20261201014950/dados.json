@@ -1,0 +1,20 @@
+{
+ "id": "v20261201014950",
+ "tema": "Como funciona um processador?",
+ "estilo": "explica3d",
+ "titulo": "Como Funciona um Processador",
+ "legenda": "Você sabia que o seu processador faz bilhões de operações em apenas um segundo? 🧠⚡ Descubra por dentro como funciona essa máquina incrível! Qual função você colocaria em um chip do futuro? Comente aqui! #tecnologia #processador #hardware #curiosidades",
+ "falas": [
+  "Você sabe como um chip do tamanho de uma moeda consegue processar bilhões de dados por segundo?",
+  "Tudo começa na UC, a Unidade de Controle, que organiza o tráfego de dados como um maestro inteligente.",
+  "Ela busca as instruções gravadas na memória do computador e decide exatamente o que deve ser feito.",
+  "Em seguida, entra em ação a ULA, a Unidade Lógica e Aritmética, a verdadeira calculadora do chip.",
+  "A ULA faz bilhões de contas matemáticas e comparações lógicas super rápidas usando apenas números binários.",
+  "Por baixo de tudo isso, existem bilhões de transistores que funcionam como pequenos interruptores de luz.",
+  "Quando o transistor deixa a energia passar é um, e quando fecha a passagem representa zero.",
+  "O Clock, que é o relógio interno, dita o ritmo constante de cada cálculo no processador.",
+  "Incrível né? Se você pudesse criar um chip hoje, qual função maluca ele teria? Comente aqui embaixo!"
+ ],
+ "criado": "2026-12-01T01:55:50",
+ "status": "previa"
+}
